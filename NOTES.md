@@ -16,6 +16,7 @@ To test auto-close safely:
 - Run `POST /admin/auto-close`.
 - Confirm only the old `AWAITING_CUSTOMER` appeal becomes `CLOSED`.
 - Confirm the recent awaiting appeal, open appeals, and already closed appeals are unchanged.
+- The backend also includes a focused unit test for the service method that closes stale awaiting appeals.
 
 To test sync idempotency:
 
@@ -25,6 +26,7 @@ To test sync idempotency:
 - Confirm it appears once.
 - Run `POST /admin/sync` again.
 - Confirm it still appears once.
+- The backend also includes a focused unit test that verifies already-synced public appeals are skipped.
 
 ## AI Usage
 
